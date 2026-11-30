@@ -1,0 +1,116 @@
+/* ==========================================
+   Variáveis com as cores da Serra do Cipó
+========================================== */
+:root {
+    --cor-verde: #2B6A47;
+    --cor-azul: #4A89B5;
+    --cor-areia: #F0EBD8;
+    --cor-texto: #2F2F2F;
+    --fonte-titulo: Arial, sans-serif;
+    --fonte-corpo: Helvetica, sans-serif;
+}
+
+/* Estilos gerais */
+body {
+    font-family: var(--fonte-corpo);
+    color: var(--cor-texto);
+    background-color: white;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Cabeçalho e Rodapé */
+header, footer {
+    background-color: var(--cor-verde);
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--cor-verde);
+}
+
+h1 {
+    color: white;
+    margin: 0;
+}
+
+/* Conteúdo Principal */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Seções */
+section {
+    margin: 2rem 0;
+    padding: 1rem;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Lista de Cores */
+.cores-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 1rem 0;
+}
+
+.cor-item {
+    flex: 1;
+    min-width: 200px;
+}
+
+.amostra {
+    height: 60px;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+    border: 1px solid #ccc;
+}
+
+.amostra.verde {
+    background-color: var(--cor-verde);
+}
+
+.amostra.azul {
+    background-color: var(--cor-azul);
+}
+
+.amostra.areia {
+    background-color: var(--cor-areia);
+}
+
+.amostra-texto {
+    height: 60px;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+    background-color: var(--cor-texto);
+    border: 1px solid #ccc;
+}
+
+/* Wireframe */
+pre {
+    background-color: var(--cor-areia);
+    padding: 1rem;
+    border-radius: 4px;
+    overflow-x: auto;
+    font-family: monospace;
+    font-size: 0.85rem;
+}
+
+ul {
+    padding-left: 1.5rem;
+}
+
+a {
+    color: var(--cor-azul);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
