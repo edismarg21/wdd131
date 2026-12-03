@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulário para avaliação de produtos e compartilhamento de feedback.">
     <meta name="author" content="Edismar Guzmán">
-    <title>Avalição de Produto</title>
+    <title>Avaliação de Produto</title>
     
     <link rel="stylesheet" href="css/estilos.css">
 
@@ -18,30 +19,30 @@
         <!--Producto-->
         <label for="produto">Nome do Produto:</label>
         <select id="produto" name="produto" required>
-         <opinion value="" disable selected>Selecione um produto</opinion>
+            <option value="" disable selected>Selecione um produto</option>
         </select>
 
         <!--Classificação--->
         <fieldset>
             <legend>Classificação Geral:</legend>
             <label>
-                <input type="radio" name="Classificacao" value="1" required>
+                <input type="radio" id="estrla1" name="Classificacao" value="1" required>
                 ☆☆☆☆☆ 1 estrela
             </label>
             <label>
-                <input type="radio" name="Classificacao" value="2">
+                <input type="radio" id="estrla2"    name="Classificacao" value="2">
                  ★★☆☆☆  2 estrela
             </label>
             <label>
-                <input type="radio" name="Classificacao" value="3">
+                <input type="radio"  id="estrla3" name="Classificacao" value="3">
                  ★★★☆☆ 3    estrela
             </label>
             <label>
-                <input type="radio" name="Classificacao" value="4">
+                <input type="radio" id="estrla4" name="Classificacao" value="4">
                 ★★★★☆ 4 estrela
             </label>
              <label>
-                <input type="radio" name="Classificacao" value="5">
+                <input type="radio" id="estrla5" name="Classificacao" value="5">
                 ★★★★★ 5 estrela
             </label>
             
@@ -75,11 +76,11 @@
                 Suporte técnico
             </label>
             <!--Avaliaçã Escrita-->
-            <label for="avaliacao">Avaliação Escrita <span style="color: #0d33ad; font-weight: normal;">(opcional)</span></label>
+            <label for="avaliacao">Avaliação Escrita <span class="opcional">(opcional)</span></label>
             <textarea id="avaliacao" name="avaliacao" rows="4" placeholder="Compartilhe sua experiência"...></textarea>
 
             <!--Nome-->
-            <label  for="nome">Seu Nome <span style="color: #0d33ad; font-weight: normal;">(opcional)</span></label>
+            <label  for="nome">Seu Nome <span class="opcional">(opcional)</span></label>
             <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
 
             <!-- ✅ COLOQUE O BOTÃO AQUI ↓↓↓ -->
@@ -92,8 +93,9 @@
         <p>&copy; 2026 ✨Edismar Guzmán✨ |Universidade Brigham Young-Idaho</p>
         <p>Última modificação: <span id="data-modificacao"></span></p>
     </footer>
-
-    <script src="script.js"></script>
+    
+    <script src="rodape.js"></script>
+    
     <script>
         document.getElementById('data-modificacao').textContent = document.lastModified;
     </script>

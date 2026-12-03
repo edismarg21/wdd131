@@ -100,3 +100,12 @@ footer {
     color: #777;
     padding: 15px;
 }
+.opcional {
+    color: #666;
+    font-weight: normal;
+}
+@media (min-width: 768px) {
+    body {
+        max-width: 700px;
+    }
+}
