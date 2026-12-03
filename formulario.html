@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Edismar Guzmán">
+    <title>Avalição de Produto</title>
+    
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+<body>
+    <header>
+        <h1>Avaliação de Produto</h1>
+    </header>
+    <main>
+        <form method="get" action="avaliacao.html">
+        <!--Producto-->
+        <label for="produto">Nome do Produto:</label>
+        <select id="produto" name="produto" required>
+         <opinion value="" disable selected>Selecione um produto</opinion>
+        </select>
+
+        <!--Classificação--->
+        <fieldset>
+            <legend>Classificação Geral:</legend>
+            <label>
+                <input type="radio" name="Classificacao" value="1" required>
+                ☆☆☆☆☆ 1 estrela
+            </label>
+            <label>
+                <input type="radio" name="Classificacao" value="2">
+                 ★★☆☆☆  2 estrela
+            </label>
+            <label>
+                <input type="radio" name="Classificacao" value="3">
+                 ★★★☆☆ 3    estrela
+            </label>
+            <label>
+                <input type="radio" name="Classificacao" value="4">
+                ★★★★☆ 4 estrela
+            </label>
+             <label>
+                <input type="radio" name="Classificacao" value="5">
+                ★★★★★ 5 estrela
+            </label>
+            
+        </fieldset>
+
+                </fieldset>  <!-- ← Fecha a parte de Classificação -->
+
+        <!-- ✅ COLOQUE AQUI A LINHA DA DATA DE INSTALAÇÃO ↓↓↓ -->
+        <label for="data">Data de Instalação:</label>
+        <input type="date" id="data" name="data" required>
+
+        <fieldset>  <!-- ← Abre a parte dos Recursos Úteis -->
+            <legend>Recursos Úteis:</legend>
+
+
+        <fieldset>
+            <label>
+                <input type="checkbox" name="recursos" value="facilidade">
+                Facilidade de uso
+            </label>
+            <label>
+                <input type="checkbox" name="recursos" value="design">
+                 Design
+            </label>
+            <label>
+                <input type="checkbox" name="recursos" value="preco">
+                Preço
+            </label>
+            <label>
+                <input type="checkbox" name="recursos" value="suporte">
+                Suporte técnico
+            </label>
+            <!--Avaliaçã Escrita-->
+            <label for="avaliacao">Avaliação Escrita <span style="color: #0d33ad; font-weight: normal;">(opcional)</span></label>
+            <textarea id="avaliacao" name="avaliacao" rows="4" placeholder="Compartilhe sua experiência"...></textarea>
+
+            <!--Nome-->
+            <label  for="nome">Seu Nome <span style="color: #0d33ad; font-weight: normal;">(opcional)</span></label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+            <!-- ✅ COLOQUE O BOTÃO AQUI ↓↓↓ -->
+            <input type="submit" value="Enviar Avaliação">
+
+        </fieldset>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2026 ✨Edismar Guzmán✨ |Universidade Brigham Young-Idaho</p>
+        <p>Última modificação: <span id="data-modificacao"></span></p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('data-modificacao').textContent = document.lastModified;
+    </script>
+    
+</body>
+</html>
