@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubra a Serra do Cipó — um tesouro natural em Minas Gerais.">
+    <meta name="author" content="Edismar Guzmán">
+    <title>Descubra a Serra do Cipó</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+        <h1>🌿 Descubra a Serra do Cipó 🌿</h1>
+        <button id="menu-botao" aria-label="Abrir menu">☰</button>
+        <nav id="navegacao">
+            <ul>
+                <li><a href="index.html" class="ativo">Início</a></li>
+                <li><a href="lugares.html">Lugares</a></li>
+                <li><a href="dicas.html">Dicas</a></li>
+                <li><a href="referencias.html">Referências</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="banner">
+            <img src="imagens/Serra.webp" alt="Vista panorâmica da Serra do Cipó">
+            <div class="texto-banner">
+                <h2>Natureza, Tranquilidade e Aventura</h2>
+                <p><strong>Conheça um dos tesouros naturais mais preservados de Minas Gerais</strong></p>
+                <a href="lugares.html" class="link-botao">Explorar Lugares</a>
+             </div>
+        </div>
+
+        <h2 class="titulo-secao">O que você vai encontrar</h2>
+
+        <!-- Aqui vem o resto do conteúdo que você mostrou antes -->
+        <div class="item-inicio">
+            <h3>💧 Cachoeiras</h3>
+            <p>Dezenas de quedas de águas em meio á mata preservada</p>
+        </div>
+
+        <div class="item-inicio">
+            <h3>🥾 Trilhas</h3>
+            <p>Percursos para todos os níveis, com visitas incríveis</p>
+        </div>
+
+        <div class="item-inicio">
+            <h3>🏞️ Paisagens</h3>
+            <p>Vistas deslumbrantes e natureza intocada</p>
+        </div>
+
+        <h3>📍 Informações Práticas</h3>
+        <div class="info-praticas">
+            <div class="info-item"><strong>Melhor época:</strong> Maio a Setembro</div>
+            <div class="info-item"><strong>Distância de BH:</strong> 100 km</div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 — Edismar Guzmán | Descubra Serra do Cipó | Projeto Final WDD 131</p>
+        <p><a href="referencias.html">Referências</a></p>
+    </footer>
+      <script>
+        const botao = document.getElementById('menu-botao');
+        const menu = document.getElementById('navegacao');
+
+        botao.addEventListener('click', function() {
+            if (menu.style.display === 'block') {
+                menu.style.display = 'none';
+            } else {
+                menu.style.display = 'block';
+            }
+        });
+    </script>
+
+
+</body>
+</html>

@@ -1,0 +1,240 @@
+:root {
+    --verde: #2d6a4f;
+    --azul: #1b4965;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+    background-color: var(--verde);
+    padding: 1rem 5%;
+    position: relative;
+    text-align: center;
+}
+
+h1 {
+    text-shadow: 0 0 8px rgba(255, 223, 0, 0.6);
+    font-size: 1.8rem;
+}
+
+#menu-botao {
+    display: none;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: transparent;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: white;
+}
+
+/* ===== NAVEGAÇÃO ===== */
+header nav ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-right: 1.5rem;
+}
+
+header nav a {
+    color: white;
+    padding: 0.5rem;
+    text-decoration: none;
+}
+
+header nav a.ativo {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* ===== CONTEÚDO PRINCIPAL ===== */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 5%;
+}
+
+/* ===== BANNER DA PÁGINA INICIAL ===== */
+.banner {
+    position: relative;
+    text-align: center;
+    margin: 2rem auto;
+    max-width: 1000px;
+}
+
+.banner img {
+    width: 90%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+    margin: 0 auto;
+}
+
+.texto-banner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.6);
+    padding: 2rem;
+    text-align: center;
+    border-radius: 4px;
+    width: 80%;
+}
+
+.texto-banner h2 {
+    margin: 0 0 0.5rem;
+    color: #2d5a3d;
+}
+
+.link-botao {
+    color: #2d5a3d;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+/* ===== SEÇÕES ===== */
+.titulo-secao {
+    margin-top: 3rem;
+    font-size: 1.4rem;
+}
+
+.linha-separadora {
+    border: none;
+    border-top: 2px solid #000;
+    margin: 1rem 0;
+}
+
+.item-inicio {
+    background: #fff;
+    padding: 1.2rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.info-praticas {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 1rem 0 2rem;
+}
+
+.info-item {
+    background: #e8f5ee;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+.info-item strong {
+    font-weight: bold;
+}
+
+/* ===== CARTOES ===== */
+.grade-destaques {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+    max-width: 1200px;
+    margin: 2rem auto 0;
+    padding: 0 1rem;
+}
+
+.cartao {
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    max-width: 380px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.cartao:hover {
+    transform: translateY(-4px);
+}
+
+.cartao h3 {
+    margin: 0 0 0.8rem;
+    font-size: 1.15rem;
+    color: #2c5f43;
+}
+
+.cartao p {
+    flex-grow: 1;
+    margin: 0 0 1rem;
+    line-height: 1.6;
+    color: #444;
+    min-height: 120px;
+}
+
+.cartao img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+/* ===== RODAPE ===== */
+footer {
+    background-color: var(--verde);
+    color: white;
+    text-align: center;
+    padding: 2rem 5%;
+    margin-top: 2rem;
+}
+
+footer a {
+    color: #90c2e7;
+    text-decoration: underline;
+}
+
+/* ===== MENU RESPONSIVO ===== */
+@media (max-width: 767px) {
+    #menu-botao {
+        display: block;
+    }
+
+    #navegacao {
+        display: none;
+    }
+
+    header nav ul {
+        background-color: var(--verde);
+        padding: 0.5rem 0 1.2rem;
+        margin: 0;
+    }
+
+    header nav ul li {
+        display: block;
+        margin: 0.8rem 0;
+    }
+
+    header nav ul li a {
+        color: white;
+        font-size: 1.1rem;
+        display: block;
+    }
+}
+

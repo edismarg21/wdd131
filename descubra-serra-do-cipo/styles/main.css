@@ -1,0 +1,464 @@
+:root {
+    --verde: #2d6a4f;
+    --azul: #1b4965;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/*=======Cabeçalho======*/
+header {
+    background-color: var(--verde);
+    padding: 1rem 5%;
+}
+h1 {
+    text-shadow: 0 0 8px rgba(255, 223, 0, 0.6);
+}
+
+.header-conteudo h1 {
+    text-shadow: 0 0 8px rgba(255, 223, 0, 0.6);
+}
+
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 5%;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+section h2 {
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--azul);
+    padding-bottom: 0.5rem;
+}
+
+section p {
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+}
+
+/* ========== Seção Hero ========== */
+.hero {
+    position: relative;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.hero img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.hero-texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+}
+
+.hero-texto h2 {
+    color: white;
+    border: none;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.botao {
+    display: inline-block;
+    background-color: var(--verde);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+.botao:hover {
+    background-color: #1f5036;
+}
+
+/* ========== Destaques ========== */
+.grade-destaques {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+    align-items: stretch;
+}
+
+/* ========== Informações Práticas ========== */
+.info-grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.info-item {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e0e0e0;
+}
+
+/* ========== Rodapé ========== */
+footer {
+    background-color: var(--verde);
+    color: white;
+    text-align: center;
+    padding: 2rem 5%;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer a {
+    color: #90c2e7;
+    text-decoration: underline;
+}
+
+.header-conteudo {
+    text-align: center;
+}
+
+#menu-botao {
+    margin-top: 0.5rem;
+}
+
+/* ========== Navegação ========== */
+header nav ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-right: 1.5rem;
+}
+
+header nav a {
+    color: white;
+    padding: 0.5rem;
+    text-decoration: none;
+}
+
+header nav a.ativo {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.categoria {
+    padding: 1.2rem;
+    background-color: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(245, 159, 0, 0.08);
+    margin-bottom: 0.8rem;
+}
+/* ========== Menu de navegação ========== */
+
+/* Esconde o botão em telas grandes */
+#menu-botao {
+    display: none;
+}
+
+/* Garante que o menu padrão fique em linha */
+header nav ul li {
+    display: inline-block;
+    margin-right: 1.5rem;
+}
+
+/* Garante que o header seja o ponto de referência para o menu absoluto */
+header {
+    position: relative;
+}
+
+/* ========== Responsivo ========== */
+@media (max-width: 767px) {
+    /* Mostra o botão */
+    #menu-botao {
+        display: block;
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background: transparent;
+        border: none;
+        font-size: 2rem;
+        color: white;
+        cursor: pointer;
+        
+
+    /* Menu escondido e flutuando sobre o conteúdo */
+    #navegacao {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        z-index: 9999;
+    }
+    }
+    /* Itens em coluna no menu aberto */
+    header nav ul li {
+        display: block;
+        margin: 0.8rem 0;
+    }
+
+    header nav ul li a {
+        display: block;
+        padding: 0.3rem;
+        color: white;
+    }
+}
+
+
+
+
+
+
+/* === ESTILOS DA PÁGINA INICIAL === */
+
+header {
+    text-align: center;
+    position: relative;
+    padding: 1rem;
+}
+
+header h1 {
+    font-size: 1.9rem;
+    color: #03290f;
+}
+
+.banner {
+    position: relative;
+    margin: 1.5rem auto;
+    max-width: 900px;
+    width: 90%;
+    overflow: hidden;
+}
+
+
+.banner img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(3, 223, 33, 0.35);
+}
+
+.texto-banner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(124, 106, 106, 0.50);
+    padding: 1rem  1.2rem;
+    text-align: center;
+    border-radius: 6px;
+    width: 80%;
+    max-width: 280px; 
+   
+  
+}
+
+.texto-banner p {
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+    color: #0f0e0e;
+}
+
+.texto-banner h2 {
+    margin: 0 0 0.5rem;
+    color: #def700;
+    webkit-text-stroke: 1px #2d5a3d;
+}
+
+.titulo-secao {
+    margin-top: 3rem;
+    font-size: 1.4rem;
+}
+
+.item-inicio {
+    background: #ffffff;
+    padding: 1.2rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.info-praticas {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 1rem 0 2rem;
+}
+
+.info-item {
+    background: #e8f5ee;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+.info-item strong {
+    font-weight: bold;
+}
+
+/* === FORÇA O MENU A FUNCIONAR === */
+@media (max-width: 767px) {
+    #menu-botao {
+        display: block;
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background: transparent;
+        border: none;
+        font-size: 2rem;
+        cursor: pointer;
+        color: white;
+        z-index: 99999;
+    }
+
+
+    #navegacao {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        z-index: 999;
+    }
+
+    header nav ul {
+        background-color: var(--verde);
+        padding: 0.5rem 0 1.2rem;
+        margin: 0;
+        list-style: none;
+        text-align: center;
+    }
+
+    header nav ul li {
+        display: block;
+        margin: 0.8rem 0;
+    }
+
+    header nav ul li a {
+        color: white;
+        font-size: 1.1rem;
+        text-decoration: none;
+        padding: 0.3rem;
+        
+    }
+}
+
+/* Ajusta a caixinha em telas pequenas */
+@media (max-width: 600px) {
+ 
+@media (max-width: 600px) {
+    .texto-banner {
+        padding: 0.5rem;
+        width: 85%;
+        max-width: 260px;
+    }
+
+    .texto-banner h2 {
+        font-size: 0.9rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .texto-banner p {
+        font-size: 0.7rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .texto-banner .link-botao {
+        font-size: 0.75rem;
+        padding: 0.35rem 0.7rem;
+    }
+}
+
+}
+header nav ul li {
+    display: inline-block;  /* ← para ficar um ao lado do outro na tela grande */
+    margin-right: 1.5rem;
+}
+#navegacao {
+    display: block;
+}
+.link-botao {
+    display: inline-block;
+    background-color: #2d5a3d;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+.link-botao:hover {
+    background-color: #1f5036;
+}
+
+/* ===== Cartões dos lugares ===== */
+
+.cartao {
+    background-color: #ffffff;
+    padding: 1rem;
+    border: 1px solid #d8e5dc;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+
+}
+
+.cartao h3 {
+    color: #2d6a4f;
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.cartao p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+    flex-grow: 1
+}
+
+.cartao img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border: 3px solid #2d6a4f;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
