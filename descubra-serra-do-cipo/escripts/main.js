@@ -3,6 +3,7 @@ const botaoMenu = document.getElementById('menu-botao');
 const navegacao = document.getElementById('navegacao');
 
 botaoMenu.addEventListener('click', function() {
+    // Verifica se o menu está visível — alterna entre aberto e fechado
     if (navegacao.style.display === 'block') {
         navegacao.style.display = 'none';
     } else {
