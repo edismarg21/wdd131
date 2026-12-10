@@ -33,9 +33,9 @@ header {
 
 
 h1, .header-conteudo h1 {
-    text-shadow: 0 0 8px rgba(255, 223, 0, 0.6);
+    text-shadow: 0 0 8px rgba(247, 235, 6, 0.993);
     font-size: 1.9rem;
-    color: #03290f;
+    color: #000402;
 }
 
    /* Botão hamburger */
@@ -314,7 +314,7 @@ footer a {
         top: 100%;
         width: 100%;
         z-index: 999;
-        
+    }
 
     /* Itens em coluna */
     header nav ul {
@@ -349,8 +349,11 @@ footer a {
     }
 
     .texto-banner h2 {
-        font-size: 0.9rem;
-        margin-bottom: 0.3rem;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #def700;
+    text-shadow: 1px 1px 3px #000, 0 0 5px white;
+    line-height: 1.3;
     }
 
     .texto-banner p {
@@ -366,5 +369,17 @@ footer a {
     h1 {
         font-size: 1.5rem;
     }
-}
+ }
+
+/* Centralizar o título em telas grandes */
+@media (min-width: 768px) {
+    .header-conteudo {
+        justify-content: center;
+        position: relative;
+    }
+
+    #menu-botao {
+        position: absolute;
+        right: 0;
+    }
 }
