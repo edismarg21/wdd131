@@ -24,9 +24,13 @@ header {
 }
 
 .header-conteudo {
-    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
     padding: 0.5rem 0;
 }
+
 
 h1, .header-conteudo h1 {
     text-shadow: 0 0 8px rgba(255, 223, 0, 0.6);
@@ -34,18 +38,15 @@ h1, .header-conteudo h1 {
     color: #03290f;
 }
 
-/* Botão do menu */
+   /* Botão hamburger */
 #menu-botao {
     display: none;
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
     background: transparent;
     border: none;
     font-size: 2rem;
     color: white;
-    cursor: pointer;
-    z-index: 99999;
+    cursor: pointe;
+    flex-shrink: 0;
 }
 
 /* Navegação padrão (tela grande) */
@@ -101,8 +102,7 @@ section p {
 .hero, .banner {
     position: relative;
     text-align: center;
-    margin-bottom: 3rem;
-    margin: 1.5rem auto;
+    margin: 1.5rem auto 3rem;
     max-width: 900px;
     width: 90%;
     overflow: hidden;
@@ -122,21 +122,17 @@ section p {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background-color: rgba(0, 0, 0, 0.4);
-    background: rgba(124, 106, 106, 0.5);
+    background: rgba(0, 0, 0, 0.25);
     color: white;
     padding: 1rem 1.2rem;
     border-radius: 8px;
     width: 90%;
     max-width: 500px;
-    max-width: 280px;
 }
 
 .hero-texto h2, .texto-banner h2 {
-    color: white;
-    border: none;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
     color: #def700;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
     -webkit-text-stroke: 1px #2d5a3d;
     margin: 0 0 0.5rem;
 }
@@ -145,8 +141,8 @@ section p {
     font-size: 0.95rem;
     margin-bottom: 0.4rem;
     color: #0f0e0e;
+     text-shadow: 1px 1px 3px white;
 }
-
 .botao, .link-botao {
     display: inline-block;
     background-color: var(--verde);
@@ -370,4 +366,5 @@ footer a {
     h1 {
         font-size: 1.5rem;
     }
+}
 }
