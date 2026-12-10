@@ -1,15 +1,19 @@
+
 // ===== MENU DE NAVEGAÇÃO =====
 const botaoMenu = document.getElementById('menu-botao');
 const navegacao = document.getElementById('navegacao');
 
-botaoMenu.addEventListener('click', function() {
-    // Verifica se o menu está visível — alterna entre aberto e fechado
-    if (navegacao.style.display === 'block') {
-        navegacao.style.display = 'none';
-    } else {
-        navegacao.style.display = 'block';
-    }
-});
+if (botaoMenu && navegacao) {
+    botaoMenu.addEventListener('click', function() {
+        if (navegacao.style.display === 'block') {
+            navegacao.style.display = 'none';
+            botaoMenu.setAttribute('aria-label', 'Abrir menu');
+        } else {
+            navegacao.style.display = 'block';
+            botaoMenu.setAttribute('aria-label', 'Fechar menu');
+        }
+    });
+}
 
 
 // ===== NOVO CÓDIGO PARA A RUBRICA =====
